@@ -54,9 +54,9 @@ export default function DesignTokens() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto p-12 relative z-10">
+    <div className="max-w-6xl mx-auto px-6 py-10 md:p-12 relative z-10">
       <header className="mb-16">
-        <h1 className="text-5xl font-extrabold tracking-tight mb-4 text-slate-900">Design Tokens</h1>
+        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-slate-900">Design Tokens</h1>
         <p className="text-xl text-slate-500 max-w-2xl leading-relaxed">
           The foundational visual elements of Loka. These tokens ensure absolute consistency and premium aesthetics across the entire Venu ecosystem.
         </p>
@@ -91,9 +91,8 @@ export default function DesignTokens() {
         }} />
       </section>
 
-      {/* TYPOGRAPHY */}
       <section className="mb-24">
-        <div className="flex items-center justify-between mb-8">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-purple-100 rounded-lg text-purple-600 shadow-sm border border-purple-200"><Type size={24} /></div>
             <h2 className="text-3xl font-bold text-slate-900">Typography</h2>
@@ -103,7 +102,7 @@ export default function DesignTokens() {
             value={previewText}
             onChange={(e) => setPreviewText(e.target.value)}
             placeholder="Type to preview..."
-            className="px-4 py-2 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 w-64 shadow-sm transition-all"
+            className="px-4 py-2 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 w-full sm:w-64 shadow-sm transition-all"
           />
         </div>
 
@@ -131,7 +130,6 @@ export default function DesignTokens() {
         </div>
       </section>
 
-      {/* ELEVATIONS & Z-INDEX */}
       <section className="mb-24">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 bg-emerald-100 rounded-lg text-emerald-600 shadow-sm border border-emerald-200"><Layers size={24} /></div>
@@ -186,7 +184,6 @@ export default function DesignTokens() {
         </div>
       </section>
       
-      {/* SPACING & RADIUS */}
       <section className="mb-24">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 bg-indigo-100 rounded-lg text-indigo-600 shadow-sm border border-indigo-200"><Grid size={24} /></div>
@@ -216,7 +213,6 @@ export default function DesignTokens() {
         </div>
       </section>
 
-      {/* MOTION */}
       <section className="mb-24">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 bg-orange-100 rounded-lg text-orange-600 shadow-sm border border-orange-200"><Move size={24} /></div>
@@ -241,7 +237,6 @@ export default function DesignTokens() {
         </div>
       </section>
 
-      {/* ICONS */}
       <section className="mb-24">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 bg-pink-100 rounded-lg text-pink-600 shadow-sm border border-pink-200"><Grid size={24} /></div>

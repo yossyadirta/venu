@@ -26,9 +26,9 @@ export default function ComponentsShowcase() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto p-12 relative z-10">
+    <div className="max-w-6xl mx-auto px-6 py-10 md:p-12 relative z-10">
       <header className="mb-16">
-        <h1 className="text-5xl font-extrabold tracking-tight mb-4 text-slate-900">Components</h1>
+        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-slate-900">Components</h1>
         <p className="text-xl text-slate-500 max-w-2xl leading-relaxed">
           The interactive building blocks of Loka. Designed with Awwwards-winning micro-interactions
           and absolute structural perfection.
