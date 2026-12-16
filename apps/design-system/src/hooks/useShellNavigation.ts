@@ -32,7 +32,6 @@ export function useShellNavigation() {
   const mainScrollRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
-    setIsMobileMenuOpen(false);
     if (mainScrollRef.current) {
       mainScrollRef.current.scrollTo({ top: 0, behavior: 'smooth' });
     }
