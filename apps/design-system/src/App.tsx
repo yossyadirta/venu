@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route, NavLink, Navigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X, ArrowUpRight, Compass, Palette, Boxes } from 'lucide-react';
+import { Menu, X, Compass, Palette, Boxes } from 'lucide-react';
 import Overview from './pages/Overview';
 import DesignTokens from './pages/DesignTokens';
 import ComponentsShowcase from './pages/ComponentsShowcase';
@@ -10,13 +10,29 @@ function LokaMark() {
   return (
     <svg width="30" height="30" viewBox="0 0 64 64" fill="none" className="shrink-0">
       <defs>
-        <linearGradient id="sidebar-loka-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="sidebar-loka-bg"
+          x1="0"
+          y1="0"
+          x2="64"
+          y2="64"
+          gradientUnits="userSpaceOnUse"
+        >
           <stop offset="0%" stop-color="#E0F2FE" />
           <stop offset="100%" stop-color="#DBEAFE" />
         </linearGradient>
       </defs>
       <rect width="64" height="64" rx="16" fill="url(#sidebar-loka-bg)" />
-      <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#93C5FD" strokeOpacity="0.7" strokeWidth="1.5" />
+      <rect
+        x="1.5"
+        y="1.5"
+        width="61"
+        height="61"
+        rx="14.5"
+        stroke="#93C5FD"
+        strokeOpacity="0.7"
+        strokeWidth="1.5"
+      />
       <path
         d="M18 16C18 13.7909 19.7909 12 22 12H27C29.2091 12 31 13.7909 31 16V39H46C48.2091 39 50 40.7909 50 43V48C50 50.2091 48.2091 52 46 52H22C19.7909 52 18 50.2091 18 48V16Z"
         fill="#007CFF"
@@ -92,18 +108,6 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
             </div>
           ))}
         </nav>
-      </div>
-
-      <div className="p-4 border-t border-slate-200/70">
-        <a
-          href="https://venu.yossyadirta.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-blue-50/80 hover:bg-blue-100/80 text-blue-700 border border-blue-200/60 text-xs font-semibold transition-all"
-        >
-          <span>Showcase: Venu App</span>
-          <ArrowUpRight size={14} className="text-blue-500" />
-        </a>
       </div>
     </div>
   );
